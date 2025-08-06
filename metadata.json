@@ -1,0 +1,5 @@
+{
+  "name": "VibeCheck",
+  "description": "Uji prompt secara batch dengan cepat menggunakan output visual.",
+  "requestFramePermissions": []
+}
